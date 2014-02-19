@@ -1,4 +1,4 @@
-# Welcome to the Faalis wiki!
+Welcome to the Faalis wiki!
 
 ## For Beginners 
-* Quick Start
+* [Quick Start](https://github.com/Yellowen/Faalis/wiki/Quick-Start)
