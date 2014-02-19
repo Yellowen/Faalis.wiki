@@ -9,11 +9,13 @@ and install your project dependencies using `bundle`:
 ```ruby
 bundle install
 ```
+
 2. Add this to your `config/environments/development.rb`
 ```ruby
 config.action_mailer.default_url_options = { :host => 'localhost:3000' }
 ```
 In production, `:host` should be set to the actual host of your application.
+
 3. Ensure you have flash messages in app/views/layouts/application.html.erb.
 For example (Only if you want to change default layout):
 ```rhtml
