@@ -1,1 +1,1 @@
-Checkout `Faalis::Permissions` code in `lib/faalis/permissions.rb`
+Checkout `Faalis` documents. Build them using `yardoc` gem
