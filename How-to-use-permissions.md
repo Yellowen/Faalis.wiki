@@ -1,6 +1,6 @@
 In this article you will learn how to use **Faalis** permissions. The **Faalis** permissions are really simple and most of the time you don't need to be worry about them.
 
-# Faalis Permissions
+## Faalis Permissions
 **Faalis** contains a full fledged users permission system using
 `cancan` gem. **Faalis** adds `read`, `update`, `create`, `destroy`
 permissions to objects you choose and authorize users access to that
@@ -34,7 +34,7 @@ end
 ```
 As you can see we just added `Faalis::Permissions` to a simple class.
 
-## User & Group
+### User & Group
 `Faalis::User` is the user model which has a many to many relation with
 `Faalis::Group` (Note: If your using **Mongoid** or any other non-relational
 mappers, then you should know that `Faalis::User` embeds many `Faalis::Group`)
@@ -45,7 +45,7 @@ by groups which user is member of.
 ### Change permissions
 TODO
 
-## Objects permissions
+### Objects permissions
 In your application you may come to a situation which you need to apply permissions on an object, a non-model object (For example if you need to add a non-model dashboard module to dashboard). In this case you just need to include `Faalis::Permissions` in your class and add your class to `models_with_permission` variable in `config/initializers/faalis.rb` like:
 
 ```ruby
