@@ -1,0 +1,1 @@
+Checkout `Faalis::Permissions` code in `lib/faalis/permissions.rb`
