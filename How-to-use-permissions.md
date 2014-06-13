@@ -1,8 +1,46 @@
 In this article you will learn how to use **Faalis** permissions. The **Faalis** permissions are really simple and most of the time you don't need to be worry about them.
 
-## Model permissions
-By default all the models of a Rails application inherit from `ActiveRecord::Base`. **Faalis** added a [Concern](http://api.rubyonrails.org/classes/ActiveSupport/Concern.html) to `ActiveRecord::Base` to apply permission system on every model. `Faalis::Permissions` is that Concern.
-`Faalis::Permissions` add default permissions to any model or object which include it. Default permissions are `read`, `create`, `update`, `destroy` (**Faalis** uses [cancan](https://github.com/ryanb/cancan)).
+# Faalis Permissions
+**Faalis** contains a full fledged users permission system using
+`cancan` gem. **Faalis** adds `read`, `update`, `create`, `destroy`
+permissions to objects you choose and authorize users access to that
+object by `cancan` gem. Of course you can edit these default permissions
+of add others too.
+
+**Faalis** subsystems are aware of permissions and authorize user access to
+any object you specified.
+
+**Faalis** implemented a Rails `concern` which adds supports for
+**permissions** to a model or any class which you want to use permissions
+for it. For example:
+
+```ruby
+class Person < ActiveRecord::Base
+  include Faalis::Permissions
+  # rest of your model
+end
+```
+**Note**: It previous versions of **Faalis** `<= 0.26.3`, `Faalis::Permissions`
+automatically included in any `ActiveRecord::Base`. But since it wasn't a good
+idea we fixed it.
+
+Now take a look at a **Mongoid** example:
+
+```ruby
+class Person
+  include Mongoid::Document
+  include Faalis::Permissions
+end
+```
+As you can see we just added `Faalis::Permissions` to a simple class.
+
+## User & Group
+`Faalis::User` is the user model which has a many to many relation with
+`Faalis::Group` (Note: If your using **Mongoid** or any other non-relational
+mappers, then you should know that `Faalis::User` embeds many `Faalis::Group`)
+
+Each `Faalis::Group` has many (embeds many)  permissions and **Faalis** authorize user access
+by groups which user is member of.
 
 ### Change permissions
 TODO
