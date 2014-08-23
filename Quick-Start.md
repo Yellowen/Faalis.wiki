@@ -50,3 +50,9 @@ For example (Only if you want to change default layout):
 ```
 5. Perfrom `rails generate faalis:install_all` to copy necessary files.
 6. Perform `rake db:migrate` and enjoy Faalis
+7. Add this to your `config/routes.rb` : 
+
+```ruby
+mount Faalis::Engine => "/"
+Faalis::Routes.define_api_routes
+```
