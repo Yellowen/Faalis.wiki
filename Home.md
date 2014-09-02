@@ -10,3 +10,4 @@ Welcome to the Faalis wiki!
 ## For Developers
 * [Create new generator](https://github.com/Yellowen/Faalis/wiki/Create-New-Generator)
 * [Create new javascript field](https://github.com/Yellowen/Faalis/wiki/Create-New-Javascript-Field)
+* [i18n](https://github.com/Yellowen/Faalis/wiki/i18n)
