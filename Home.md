@@ -10,6 +10,7 @@ Welcome to the Faalis wiki!
 ## For Developers
 * [Create new generator](https://github.com/Yellowen/Faalis/wiki/Create-New-Generator)
 * [Create new javascript field](https://github.com/Yellowen/Faalis/wiki/Create-New-Javascript-Field)
+* [Relation fields guide](https://github.com/Yellowen/Faalis/wiki/Relation-fields-guide) 
 * Translation
     * [Client Side] (https://github.com/Yellowen/Faalis/wiki/Client-Side-Translation)
     * [Server Side] (https://github.com/Yellowen/Faalis/wiki/Server-Side-Translation)
