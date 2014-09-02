@@ -10,4 +10,7 @@ Welcome to the Faalis wiki!
 ## For Developers
 * [Create new generator](https://github.com/Yellowen/Faalis/wiki/Create-New-Generator)
 * [Create new javascript field](https://github.com/Yellowen/Faalis/wiki/Create-New-Javascript-Field)
-* [I18n](https://github.com/Yellowen/Faalis/wiki/i18n)
+* Translation
+    * [Client Side] (https://github.com/Yellowen/Faalis/wiki/i18n)
+    * [Server Side] (https://github.com/Yellowen/Faalis/wiki/i18n)
+    * [Add new language] (https://github.com/Yellowen/Faalis/wiki/Add-New-Language)
