@@ -1,4 +1,3 @@
-
 For creating Javascript translation files should install this packages in your project locally :
 
 `
@@ -16,14 +15,14 @@ rails generate faalis:js:install_i18n
 And then you can collect translation strings by running the task of i18n  :
 
 `
-bundle exec rake faalis:js:i18n:collect
+bundle exec rake js:i18n:collect
 `
 
 
 After that you need to compile the translations 
 
 `
-bundle exec rake faalis:js:i18n:compile
+bundle exec rake js:i18n:compile
 `
 
 Don't forget to add `/node_modules` in your .gitignore file
