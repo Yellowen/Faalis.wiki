@@ -8,6 +8,7 @@ In this article we will show you how to start you development using  [Faalis](ht
 source 'http://rails-assets.org'
 ```
 **NOTE**: Remember to add this source not to replace the default one.
+
 2. Add `faalis` gem and it's dependencies to your `Gemfile` like:
 ```ruby
 group :development, :test do
