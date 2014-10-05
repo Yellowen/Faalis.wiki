@@ -50,11 +50,5 @@ For example (Only if you want to change default layout):
 ```
 
 * Perfrom `rails generate faalis:install_all` to copy necessary files.
-* Add this to your `config/routes.rb` :
-
-```ruby
-mount Faalis::Engine => "/"
-Faalis::Routes.define_api_routes
-```
-
+> **NOTE**: If you want to use `Mongoid` with **Faalis** use `--mongoid` with `faalis:install_all`.
 * Perform `rake db:migrate` and enjoy Faalis
