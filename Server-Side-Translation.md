@@ -10,7 +10,12 @@ now require this in  Rakefile
 `
 require 'gettext_i18n_rails/tasks'
 `
-
+With this command you can add new language
 `rake gettext:add_language[XX]
-
 `
+and then should use find and pack strings by this commands :
+`
+rake gettext:find
+rake gettext:pack
+`
+
