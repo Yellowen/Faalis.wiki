@@ -2,6 +2,7 @@ For creating Javascript translation files should install this packages in your p
 
 `
  npm install grunt --save-dev
+
  npm install grunt-angular-gettext --save-dev
 `
 
