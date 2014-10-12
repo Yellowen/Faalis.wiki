@@ -1,10 +1,10 @@
 For creating Javascript translation files should install this packages in your project locally :
 
-`
+```
  npm install grunt --save-dev
 
  npm install grunt-angular-gettext --save-dev
-`
+```
 
 Now you should copy files by this generator :
 
