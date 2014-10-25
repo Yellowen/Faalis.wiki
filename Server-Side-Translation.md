@@ -16,6 +16,8 @@ With this command you can add new language
 and then should use find and pack strings by this commands :
 `
 rake gettext:find
+
+
 rake gettext:pack
 `
 
