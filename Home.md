@@ -12,7 +12,7 @@ Welcome to the Faalis wiki!
 * [Create new javascript field](https://github.com/Yellowen/Faalis/wiki/Create-New-Javascript-Field)
 * [Relation fields guide](https://github.com/Yellowen/Faalis/wiki/Relation-fields-guide) 
 * Client Side Application 
-    * [Resource Factory](https://github.com/Yellowen/Faalis/wiki/client_side_app/resource_factory)
+    * [Resource Factory](https://github.com/Yellowen/Faalis/wiki/Resource-Factory)
 * Translation
     * [Client Side] (https://github.com/Yellowen/Faalis/wiki/Client-Side-Translation)
     * [Server Side] (https://github.com/Yellowen/Faalis/wiki/Server-Side-Translation)
