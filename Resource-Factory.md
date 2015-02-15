@@ -1,4 +1,4 @@
-# Resource Factory
+
 
 Resource factory is the most important part in client side application, if you want to use **Faalis**
 controllers in you own code. Practically using **Faalis** generators will do.
