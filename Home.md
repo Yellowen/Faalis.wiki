@@ -13,7 +13,7 @@ Welcome to the Faalis wiki!
 * [Relation fields guide](https://github.com/Yellowen/Faalis/wiki/Relation-fields-guide) 
 * Client Side Application 
     * [Resource Factory](https://github.com/Yellowen/Faalis/wiki/Resource-Factory)
-* Translation
-    * [Client Side] (https://github.com/Yellowen/Faalis/wiki/Client-Side-Translation)
-    * [Server Side] (https://github.com/Yellowen/Faalis/wiki/Server-Side-Translation)
-    * [Add new language] (https://github.com/Yellowen/Faalis/wiki/Add-New-Language)
+## Translation
+* [Client Side] (https://github.com/Yellowen/Faalis/wiki/Client-Side-Translation)
+* [Server Side] (https://github.com/Yellowen/Faalis/wiki/Server-Side-Translation)
+* [Add new language] (https://github.com/Yellowen/Faalis/wiki/Add-New-Language)
